@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1355</width>
+    <height>768</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestion des Clients</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(252, 252, 252);</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>10</y>
+      <width>1351</width>
+      <height>761</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="pagecommande">
+     <widget class="QTableView" name="tableView">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>90</y>
+        <width>921</width>
+        <height>471</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonStatCommandes">
+      <property name="geometry">
+       <rect>
+        <x>640</x>
+        <y>630</y>
+        <width>261</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Stats</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonPDFCommandes">
+      <property name="geometry">
+       <rect>
+        <x>940</x>
+        <y>630</y>
+        <width>241</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>PDF</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Supprimer_2">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>630</y>
+        <width>141</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Supprimer</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonQR">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>630</y>
+        <width>181</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>QR CODE</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="tricommandes">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>700</y>
+        <width>181</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Tri</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxCommandes">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>700</y>
+        <width>251</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>date_commande</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>statut</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>id_client</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>prix le plus eleve</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLineEdit" name="lineEditRecherche_2">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>30</y>
+        <width>921</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_19">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>200</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Prix</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditNomID">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>120</y>
+        <width>201</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_8">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>50</y>
+        <width>311</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Gestion Commandes</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxStatut">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>310</y>
+        <width>201</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>En Cours</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>livrée</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Annulé</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>En attente</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QPushButton" name="pushButton_11">
+      <property name="geometry">
+       <rect>
+        <x>50</x>
+        <y>570</y>
+        <width>161</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Annule</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_12">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>400</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Date </string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_10">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>570</y>
+        <width>161</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Confirme</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditNomPrix">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>210</y>
+        <width>201</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_17">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>310</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Statut</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_20">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>120</y>
+        <width>161</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>ID Client</string>
+      </property>
+     </widget>
+     <widget class="QDateEdit" name="dateEdit">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>400</y>
+        <width>201</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>20</y>
+        <width>371</width>
+        <height>691</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonClients">
+      <property name="geometry">
+       <rect>
+        <x>940</x>
+        <y>700</y>
+        <width>251</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;
+
+</string>
+      </property>
+      <property name="text">
+       <string>Gestion Clients</string>
+      </property>
+     </widget>
+     <zorder>label_3</zorder>
+     <zorder>label_17</zorder>
+     <zorder>dateEdit</zorder>
+     <zorder>pushButton_11</zorder>
+     <zorder>label_20</zorder>
+     <zorder>pushButton_10</zorder>
+     <zorder>pushButton_8</zorder>
+     <zorder>comboBoxStatut</zorder>
+     <zorder>lineEditNomPrix</zorder>
+     <zorder>label_12</zorder>
+     <zorder>lineEditNomID</zorder>
+     <zorder>label_19</zorder>
+     <zorder>tableView</zorder>
+     <zorder>pushButtonStatCommandes</zorder>
+     <zorder>pushButtonPDFCommandes</zorder>
+     <zorder>Supprimer_2</zorder>
+     <zorder>pushButtonQR</zorder>
+     <zorder>tricommandes</zorder>
+     <zorder>comboBoxCommandes</zorder>
+     <zorder>lineEditRecherche_2</zorder>
+     <zorder>pushButtonClients</zorder>
+    </widget>
+    <widget class="QWidget" name="pageclients">
+     <widget class="QPushButton" name="pushButton_SMS">
+      <property name="geometry">
+       <rect>
+        <x>680</x>
+        <y>650</y>
+        <width>251</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>SMS</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonStat">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>650</y>
+        <width>251</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Stats</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="tri">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>710</y>
+        <width>251</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Tri</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Supprimer">
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>690</y>
+        <width>161</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Supprimer</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBox_2">
+      <property name="geometry">
+       <rect>
+        <x>680</x>
+        <y>710</y>
+        <width>251</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>Ville </string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Gouvernerat </string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Code postal</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QPushButton" name="pushButtonPDF">
+      <property name="geometry">
+       <rect>
+        <x>960</x>
+        <y>650</y>
+        <width>261</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>PDF</string>
+      </property>
+     </widget>
+     <widget class="QTableView" name="tableView_2">
+      <property name="geometry">
+       <rect>
+        <x>400</x>
+        <y>90</y>
+        <width>931</width>
+        <height>531</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditRecherche">
+      <property name="geometry">
+       <rect>
+        <x>400</x>
+        <y>10</y>
+        <width>931</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;
+
+
+</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditEmail">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>240</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_10">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>230</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Email</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_7">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>381</width>
+        <height>731</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditRue">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>460</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_13">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>450</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>RUE</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_8">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>100</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Nom</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditTelephone">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>320</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_15">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>570</y>
+        <width>181</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>code postal</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_16">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>390</y>
+        <width>191</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Gouvernerat</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditPrenom">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>170</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_22">
+      <property name="geometry">
+       <rect>
+        <x>50</x>
+        <y>30</y>
+        <width>311</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Gestion Client</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_14">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>510</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Ville</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_9">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>160</y>
+        <width>151</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Prenom</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditNom">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>100</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxGouvernerat">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>400</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>Tunis</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Ariana</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Ben Arous</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Bizerte</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Mahdia</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Monastir</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_11">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>310</y>
+        <width>181</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    background-color: transparent;    /* Pas de fond */
+    border: none;                     /* Pas de contour */
+    color: black;                     /* Couleur du texte */
+    font-size: 25px;                  /* Taille du texte */
+    font-family: &quot;Verdana&quot;;/* Police artistique */
+    font-style: italic;               /* Italique */
+    padding: 8px;                     /* Espacement interne */</string>
+      </property>
+      <property name="text">
+       <string>Telephone </string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditCode">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>580</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineEditVille">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>520</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 15px;            /* Taille du texte */
+    font-family: &quot;Segoe Script&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Confirmer">
+      <property name="geometry">
+       <rect>
+        <x>210</x>
+        <y>630</y>
+        <width>151</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Confirme</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Annuler">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>630</y>
+        <width>141</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #FCFCFC;   /* Fond rose pastel */
+    border: 1px solid black;    /* Contour noir */
+    border-radius: 8px;         /* Coins légèrement arrondis */
+    color: black;               /* Couleur du texte */
+    font-size: 20px;            /* Taille du texte */
+    font-family: &quot;Verdana&quot;;  /* Police artistique */
+    font-style: italic;         /* Optionnel : style italique */
+    padding: 8px;               /* Espacement interne */
+</string>
+      </property>
+      <property name="text">
+       <string>Annule</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButtonCommandes">
+      <property name="geometry">
+       <rect>
+        <x>960</x>
+        <y>700</y>
+        <width>261</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #6495ED;   /* Bleu azur clair */
+    border: 1px solid black;     /* Bordure noire très fine */
+    border-radius: 6px;          /* Coins légèrement arrondis (optionnel) */
+    color: white;                /* Texte blanc pour le contraste */
+    font-size: 20px;
+    font-family: &quot;Verdana&quot;;      /* Police simple et lisible */
+    font-style: normal;
+    padding: 6px;
+</string>
+      </property>
+      <property name="text">
+       <string>interface Commandes </string>
+      </property>
+     </widget>
+     <zorder>label_7</zorder>
+     <zorder>pushButton_SMS</zorder>
+     <zorder>pushButtonStat</zorder>
+     <zorder>tri</zorder>
+     <zorder>Supprimer</zorder>
+     <zorder>comboBox_2</zorder>
+     <zorder>pushButtonPDF</zorder>
+     <zorder>tableView_2</zorder>
+     <zorder>lineEditRecherche</zorder>
+     <zorder>lineEditEmail</zorder>
+     <zorder>label_10</zorder>
+     <zorder>lineEditRue</zorder>
+     <zorder>label_13</zorder>
+     <zorder>label_8</zorder>
+     <zorder>lineEditTelephone</zorder>
+     <zorder>label_15</zorder>
+     <zorder>label_16</zorder>
+     <zorder>lineEditPrenom</zorder>
+     <zorder>pushButton_22</zorder>
+     <zorder>label_14</zorder>
+     <zorder>label_9</zorder>
+     <zorder>lineEditNom</zorder>
+     <zorder>comboBoxGouvernerat</zorder>
+     <zorder>label_11</zorder>
+     <zorder>lineEditCode</zorder>
+     <zorder>lineEditVille</zorder>
+     <zorder>Confirmer</zorder>
+     <zorder>Annuler</zorder>
+     <zorder>pushButtonCommandes</zorder>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>
